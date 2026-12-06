@@ -1,33 +1,34 @@
-### 🌐 Socials
-<a href="https://linkedin.com/in/joaodanielr" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
+# GitHub profile README: orbit banner (short design)
 
+Date: 2026-12-05. Repo: JoaoDanielRamos/JoaoDanielRamos.
 
- ### 🛠 Tech Stack
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) 
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=flat&logo=SASS&logoColor=white) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) 
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=flat&logo=bootstrap&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) 
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=react-router&logoColor=white) 
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=flat&logo=redux&logoColor=white) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=flat&logo=mysql&logoColor=white) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) 
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) 
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) 
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=flat&logo=jira&logoColor=white) 
+## Why
+The README is from 2022: a badge wall with old tools, broken Adobe logos and no word on what João does now.
+He wants it to look cool to professionals while showing his taste: minimal, effective UI.
 
- ### 👾 Extras
-![Adobe Illustrator](https://img.shields.io/badge/adobeillustrator-%23FF9A00.svg?style=flat&logo=adobeillustrator&logoColor=white) 
-![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=flat&logo=adobephotoshop&logoColor=white) 
-![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=flat&logo=adobeindesign&logoColor=white) 
-![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=flat&logo=Adobe%20Lightroom&logoColor=white) 
-![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=flat&logo=Adobe%20XD&logoColor=#FF61F6) 
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white) 
-![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=flat&logo=Trello&logoColor=white) 
+## What
+The README holds one thing: an animated banner. Nothing else.
+
+- Left: "João Ramos" in Geist (semibold, tight), under it "FULL-STACK WEB DEVELOPER · VANCOUVER" in Geist Mono, small caps, spaced.
+- Right: his stack orbiting a small glowing dot on three rings, each logo in its brand colour, kept upright as the rings turn:
+  - inner ring, design: Figma, Illustrator, Photoshop, InDesign
+  - middle ring, back end and data: Node.js, Python, SQL, MongoDB, Supabase
+  - outer ring, front end: React, Next.js, TypeScript, JavaScript, Tailwind, CSS, Sass
+- No background: it sits on whatever GitHub theme the visitor uses (his own is a dimmed dark, #1e242a).
+- Not wanted: Guidebellum's colours or fonts, Inter-style "AI" fonts, a tagline, a text section or links below the banner.
+
+## Approaches
+- **Animated SVG (chosen, the only good fit):** text turned into outlines and logo shapes drawn in, so nothing loads from outside; crisp, small, CSS animation inside the file.
+- GIF or video: blurry, several MB, visible loop jump. Dropped.
+- SVG that loads fonts or logos from outside: GitHub's image proxy blocks them; that is why the Adobe badges broke. Dropped.
+
+## My calls (for João to check)
+- Two files, `assets/banner-dark.svg` and `assets/banner-light.svg`, picked by `<picture>` with `prefers-color-scheme`. The light one uses dark text and fainter rings; Next.js turns black.
+- Ring speeds 38 s / 56 s / 80 s; animation is turned off for visitors who ask for reduced motion.
+- The banner links to joaoramos.com.
+- Logos from the Simple Icons set; Illustrator, Photoshop and InDesign drawn as "Ai / Ps / Id" tiles; SQL as a plain database icon.
+- The script that makes the SVGs stays on his machine, outside the repo. Only the two SVGs and the README are committed.
+- Nothing is committed or pushed without his yes.
+
+## Left to the builder
+Exact sizes and spacing (around 850 × 280, the width of the README box), how to outline the text, starting angles of the logos.
